@@ -25,5 +25,8 @@
     "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.4.1"
+  },
+  "dependencies": {
+    "date-fns": "^4.4.0"
   }
 }
