@@ -3,11 +3,14 @@
 
 :root {
     font-size: 20px;
-    --dark: #101010;
-    --medium: #202020;
-    --light: #383838;
     --blue: #AEC6CF;
     --pink: #FFD1DC;
+
+
+    --Xdark: #0A2647;
+    --dark: #144272;
+    --medium: #205295;
+    --light: #2C74B3;
 }
 
 * {
@@ -30,113 +33,143 @@ body {
 .master-container {
     /* flex stuff */
     display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
+    flex-direction: column;
 
     /* dimensions */
     height: 100vh;
-    padding: 20px 0px;
+    width: 100vw;
+    padding: 0px 0px;
 
 }
 
-.tabs {
-    display: flex;
-    flex-direction: column;
-    height: 80%;
-}
-
-.tab {
-
-    /* coloring */
-    background-color: var(--dark);
-    color: white;
-
-    /* border */
-    border: solid white 2px;
-    
-    /* dimensions */
-    height:40px;
-    width: 175px;
-    padding: 5px 10px;
-
-    /* flex stuff */
+.header {
     display: flex;
     align-items: center;
+    justify-content: space-around;
+    background-color:var(--Xdark);
 }
 
-.content {
-    background-color: var(--dark);
-    width: 500px;
-    height: 80%;
-
-    /* dimesions */
-    padding: 30px 30px;
-
+.logo {
+    width: 60px;
+    margin: 0px 30px;
 }
 
-.content-title {
-    /* font and text*/
-    font-size: 2rem;
+.super-title {
+    flex: 1;
     text-align: center;
-    text-decoration: underline;
-
-    /* dimnsions */
-    margin-bottom: 20px;
-
+    font-size: 1.5rem;
 }
 
-.tasks {
+.ellipsis {
+    color: white;
+    margin: 0px 30px;
+}
+
+.main-container {
     /* flex stuff */
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: flex-start;
 
-    /* color */
-    background-color: var(--pink);
+    background-image: url(./images/background/mumbai2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex: 1;
 }
 
-.task {
-    /* dimension */
-    width: 250px;
-    height: 40px;
-    margin: 5px 0px;
-    padding:5px 10px;
+.list {
+    /* color stuff*/
+    background-color: var(--dark);
 
-    /* color */
-    background-color: var(--blue);
+    /* flex stuff */
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+
+    /* dimensions */
+    width:300px;
+    padding: 15px 10px 10px 10px;
+    margin: 30px;
+
+    /* border */
+    border-radius: 10px;
+}
+
+.add-list {
+    /* color stuff*/
+    background-color: var(--dark);
 
     /* flex stuff */
     display: flex;
     align-items: center;
+
+    /* dimensions */
+    width: 200px;
+    height: 50px;
+    padding:10px 20px;
+    margin:30px;
+
+    /* border */
+    border-radius: 10px;
 }
 
-.task::before {
-    content: "";
-    display: inline-block;
-    width: 20px;
-    aspect-ratio: 1 / 1;
-    margin-right: 8px;
-    background-image: url(./images/check-box-empty.svg);
-     background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-    vertical-align: middle;
-}
-
-
-
-
-
-/* colors class */
-.dark {
-    background-color: var(--dark);
-}
-
-.medium {
+.add-list:hover {
     background-color: var(--medium);
 }
 
-.light {
-    background-color: var(--light);
+.list-content {
+    flex-direction: column;
+    scrollbar-width: thin;
+    max-height: 300px;
+    overflow-y: scroll;
+    scrollbar-color: var(--light) var(--dark);
+}
+
+.task {
+    /* color stuff */
+    background-color: var(--medium);
+
+    /* dimesions */
+    height: 50px;
+    margin: 10px 0px;
+    padding: 10px 20px;
+
+    /* border */
+    border-radius: 10px;
+    border: 3px solid var(--medium);
+
+    /* flex stuff */
+    display: flex;
+    align-items: center;
+}
+
+.list-title {
+    font-size:1.2rem;
+}
+
+.task:hover {
+    border-color: var(--light);
+}
+
+.add-task-btn {
+    font-size:1.1rem;
+    color: white;
+    height:40px;
+    border: none;
+    background-color: inherit;
+
+    display: flex;
+    align-items: center;
+}
+
+.add-task-btn:hover {
+    border-radius: 10px;
+    background-color: var(--medium);
+}
+
+
+.plus {
+    height: 1.2rem;
+    margin: 5px;
 }
