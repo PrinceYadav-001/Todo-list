@@ -22,6 +22,10 @@
   },
   "homepage": "https://github.com/PrinceYadav-001/template-webpack#readme",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "3.10.3",
     "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.4.1"

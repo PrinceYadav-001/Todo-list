@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    font-size: 20px;
+    --dark: #101010;
+    --medium: #202020;
+    --light: #383838;
+    --blue: #AEC6CF;
+    --pink: #FFD1DC;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    /* color  */
+    background-color: #383838;
+    color: white;
+
+    /* dimensions */
+    padding: 0;
+    margin: 0;
+
+    /* font */
+    font-family: Roboto;
+}
+
+.master-container {
+    /* flex stuff */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    /* dimensions */
+    height: 100vh;
+    padding: 20px 0px;
+
+}
+
+.tabs {
+    display: flex;
+    flex-direction: column;
+    height: 80%;
+}
+
+.tab {
+
+    /* coloring */
+    background-color: var(--dark);
+    color: white;
+
+    /* border */
+    border: solid white 2px;
+    
+    /* dimensions */
+    height:40px;
+    width: 175px;
+    padding: 5px 10px;
+
+    /* flex stuff */
+    display: flex;
+    align-items: center;
+}
+
+.content {
+    background-color: var(--dark);
+    width: 500px;
+    height: 80%;
+
+    /* dimesions */
+    padding: 30px 30px;
+
+}
+
+.content-title {
+    /* font and text*/
+    font-size: 2rem;
+    text-align: center;
+    text-decoration: underline;
+
+    /* dimnsions */
+    margin-bottom: 20px;
+
+}
+
+.tasks {
+    /* flex stuff */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    /* color */
+    background-color: var(--pink);
+}
+
+.task {
+    /* dimension */
+    width: 250px;
+    height: 40px;
+    margin: 5px 0px;
+    padding:5px 10px;
+
+    /* color */
+    background-color: var(--blue);
+
+    /* flex stuff */
+    display: flex;
+    align-items: center;
+}
+
+.task::before {
+    content: "";
+    display: inline-block;
+    width: 20px;
+    aspect-ratio: 1 / 1;
+    margin-right: 8px;
+    background-image: url(./images/check-box-empty.svg);
+     background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    vertical-align: middle;
+}
+
+
+
+
+
+/* colors class */
+.dark {
+    background-color: var(--dark);
+}
+
+.medium {
+    background-color: var(--medium);
+}
+
+.light {
+    background-color: var(--light);
+}
