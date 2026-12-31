@@ -1,9 +1,33 @@
+import checkedCircle from "./images/icons/circle-tick.svg";
+import uncheckedCircle from "./images/icons/circle.svg";
+
 function createTaskDisplay(task) {
+
+    //create the main container
     let taskDisplay = document.createElement("div");
     taskDisplay.classList.add("task");
-
-    taskDisplay.textContent = task.title;
     taskDisplay.dataset.id = task.id;
+    
+    //create the checkbox
+    let taskMarkBtn = document.createElement("button");
+    taskMarkBtn.classList.add("task-mark-btn");
+    
+    let checkImg = document.createElement("img");
+    checkImg.src = task.marked? checkedCircle : uncheckedCircle;
+
+    taskMarkBtn.appendChild(checkImg);
+
+
+    //create the task title div
+    let taskTitle = document.createElement("div");
+    taskTitle.classList.add("task-title");
+    taskTitle.textContent = task.title;
+
+
+    // add checkbox div and task title div
+    taskDisplay.appendChild(taskMarkBtn);
+    taskDisplay.appendChild(taskTitle);
+    
 
     return taskDisplay;
 }

@@ -25,6 +25,7 @@ class ToDo {
         this.checklist = [];
         this.id = id;
         this.checklistIdCnt = 0;
+        this.marked = false;
     }
 
     changeTitle(newTitle) {
@@ -64,6 +65,10 @@ class ToDo {
     }
     markChecklistItem(id, state) {
         this.getChecklistItem(id).marked = state;
+    }
+
+    markSelf(state) {
+        this.marked = state;
     }
 
 }

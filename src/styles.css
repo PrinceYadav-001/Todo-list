@@ -133,7 +133,7 @@ body {
     /* dimesions */
     height: 50px;
     margin: 10px 0px;
-    padding: 10px 20px;
+    padding: 10px 0px;
 
     /* border */
     border-radius: 10px;
@@ -173,4 +173,15 @@ body {
 .plus {
     height: 1.2rem;
     margin: 5px;
+}
+
+.task-mark-btn {
+    /* removing btn style */
+    background-color: rgba(0, 0, 0, 0);
+    border:none;
+
+    /* flex stuff */
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
