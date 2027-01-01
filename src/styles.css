@@ -185,3 +185,47 @@ body {
     justify-content: center;
     align-items: center;
 }
+
+.task-done {
+    text-decoration: line-through;
+}
+
+
+.add-task-form {
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.task-input {
+    background-color: var(--medium);
+    border: none;
+    height: 70px;
+    width:100%;
+
+    border-radius: 10px;
+    color:white;
+    font-size:1rem;
+    padding: 0px 10px;
+}
+
+.task-input::placeholder {
+    color:gray;
+    font-size:inherit;
+}
+
+.submit-task-name {
+    width: 100px;
+    height: 50px;
+    margin-top:10px;
+
+    border-radius: 10px;
+}
+
+.add-task-form.expanded {
+    margin: 10px 10px 0px 0px;
+}
+
+

@@ -11,8 +11,20 @@ function createTaskDisplay(task) {
     //create the checkbox
     let taskMarkBtn = document.createElement("button");
     taskMarkBtn.classList.add("task-mark-btn");
+
+    taskMarkBtn.addEventListener("click", (event)=> {
+        if (task.marked) {
+            task.marked = false;
+            resetTaskDisplay(event.currentTarget.parentElement);
+        }
+        else {
+            task.marked = true;
+            completeTaskDisplay(event.currentTarget.parentElement);
+        }
+    });
     
     let checkImg = document.createElement("img");
+    checkImg.classList.add("task-mark-img");
     checkImg.src = task.marked? checkedCircle : uncheckedCircle;
 
     taskMarkBtn.appendChild(checkImg);
@@ -68,6 +80,22 @@ function addListDisplayToPage(listDisplay) {
     let mainContent = document.querySelector(".main-container");
     let addList = mainContent.querySelector(".add-list");
     addList.before(listDisplay);
+}
+
+function completeTaskDisplay(task) {
+    let checkImg = task.querySelector(".task-mark-img");
+    let checkTitle = task.querySelector(".task-title");
+
+    checkTitle.classList.add("task-done");
+    checkImg.src = checkedCircle;
+}
+
+function resetTaskDisplay(task) {
+    let checkImg = task.querySelector(".task-mark-img");
+    let checkTitle = task.querySelector(".task-title");
+
+    checkTitle.classList.remove("task-done");
+    checkImg.src = uncheckedCircle;
 }
 
 export {createTaskDisplay, createListDisplay, addListDisplayToPage};
